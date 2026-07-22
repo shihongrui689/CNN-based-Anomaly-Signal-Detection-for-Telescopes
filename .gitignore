@@ -1,0 +1,13 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 数据集
+data/
+
+# Jupyter 检查点
+.ipynb_checkpoints/
+
+# 虚拟环境
+venv/
+env/
